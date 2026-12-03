@@ -89,6 +89,7 @@ Berdasarkan kebutuhan tersebut, dikembangkan sebuah program konsol berbasis baha
 ---
 
 ## Flowchart
-*(Unggah file gambar flowchart kamu ke repositori dengan nama `flowchart-productivity.png`, lalu biarkan baris di bawah ini agar gambarnya langsung muncul di halaman GitHub)*
 
-![Flowchart Program Productivity Tracker](flowchart-productivity.png)
+<img width="3172" height="4628" alt="flowchart" src="https://github.com/user-attachments/assets/ea4ec09a-60fa-4e9e-9f6a-cccb8a4de325" />
+![Uploading flowchart.png…]()
+
