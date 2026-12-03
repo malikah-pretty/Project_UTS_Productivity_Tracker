@@ -91,5 +91,4 @@ Berdasarkan kebutuhan tersebut, dikembangkan sebuah program konsol berbasis baha
 ## Flowchart
 
 <img width="3172" height="4628" alt="flowchart" src="https://github.com/user-attachments/assets/ea4ec09a-60fa-4e9e-9f6a-cccb8a4de325" />
-![Uploading flowchart.png…]()
 
