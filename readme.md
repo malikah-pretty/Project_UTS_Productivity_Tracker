@@ -1,8 +1,8 @@
 # Project UTS: All-in-One Girly Productivity & Self-Care Tracker
 
 **Tugas Pengganti UTS / UAS — Program Pelacak Produktivitas & Keseimbangan Harian Berbasis Konsol**  
-**Nama:** [Isi Nama Lengkapmu]  
-**NIM:** [Isi NIM-mu]  
+**Nama:** Malikah Rafa Mu'azah
+**NIM:** 2609076015
 
 ---
 
